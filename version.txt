@@ -1,0 +1,18 @@
+Product:    UPort series Android Driver
+Version:    1.0
+Date:       07/26/2013
+Company:    Moxa Inc.
+
+Support Platform:
+-----------------
+Android 3.1.x and later
+
+Supported Product:
+------------------------
+UPort 1110, 1130, 1150, 1150I
+UPort 1250, 1250I, 1410, 1450, 1450I, 1610-8, 1610-16, 1650-8, 1650-16
+
+Release Note:
+--------------
+Ver1.0 Build 13072618
+1.  Newly released.
