@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MxUPortAPI Demo</string>
+    <string name="action_settings">Settings</string>
+    <string name="button_start">Start</string>
+    <string name="button_scan">Scan</string>
+    <string name="button_stop">Stop</string>
+    <string name="button_open">Open</string>
+    <string name="button_close">Close</string>
+    <string name="button_write">Write</string>
+	<string name="button_set_name">Change</string>
+    <string name="button_get_property">Property</string>
+    <string name="button_toggle_rts">RTS</string>
+    <string name="button_toggle_dtr">DTR</string>
+    <string name="button_flush">Flush</string>
+	<string name="text_serial_port">Serial port</string>
+	<string name="text_baud_rate">Baud rate</string>
+	<string name="text_data_bits">Data bits</string>
+	<string name="text_parity">Parity</string>
+	<string name="text_stop_bits">Stop bits</string>
+	<string name="text_flow_control">Flow control</string>
+	<string name="text_change_port_name">Change name</string>
+		
+    
+    <string-array name="baud_rate_array">
+        <item>110</item>
+        <item>150</item>
+        <item>300</item>
+        <item>600</item>
+        <item>1200</item>
+        <item>1800</item>
+        <item>2400</item>
+        <item>4800</item>
+        <item>7200</item>
+		<item>9600</item>
+		<item>19200</item>
+		<item>38400</item>
+		<item>57600</item>
+		<item>115200</item>
+		<item>230400</item>
+		<item>460800</item>
+		<item>921600</item>
+	</string-array>
+
+    <string-array name="data_bits_array">
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <string-array name="parity_array">
+        <item>None</item>
+        <item>Even</item>
+        <item>Odd</item>
+    </string-array>
+    
+    <string-array name="stop_bits_array">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+        
+    <string-array name="flow_control_array">
+        <item>RTS/CTS</item>
+        <item>XON/XOFF</item>
+        <item>None</item>
+    </string-array>
+    
+    
+</resources>

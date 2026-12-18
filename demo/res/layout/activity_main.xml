@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity" >
+
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="top"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context=".MainActivity" >
+    
+    <TextView
+        android:id="@+id/text_Version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentLeft="true"
+    	android:textColor="#B2C896"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+    
+    <!-- Row 1: "Serial port" -->
+    <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/text_Version"
+        android:layout_alignParentLeft="true"
+        android:text="@string/text_serial_port"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <!-- Row 1: Serial port spinner -->
+    <Spinner
+        android:id="@+id/spinner_port_name"
+        style="@style/AppBaseTheme"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/textView1"
+        android:layout_toRightOf="@+id/textView1"
+        android:layout_marginLeft="30dp"
+        android:prompt="@string/app_name" />
+
+    <!-- Row 2: "Change port name"-->
+    <TextView
+        android:id="@+id/textViewChangePortName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_port_name"
+        android:text="@string/text_change_port_name"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <!-- Row 2: Change port name edit-->
+    <EditText
+        android:id="@+id/edit_set_name"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/textViewChangePortName"
+        android:layout_toRightOf="@+id/textViewChangePortName"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:ems="10"
+        android:inputType="text" />
+    
+    <!-- Row 2: Change button-->
+	<Button
+        android:id="@+id/button_set_name"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/edit_set_name"
+        android:layout_toRightOf="@id/edit_set_name"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnSetPortName"
+        android:text="@string/button_set_name" />
+    
+	<!-- Row 3: "Baud rate" -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/button_set_name"
+        android:text="@string/text_baud_rate"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+    
+    <!-- Row 4: "Baud rate spinner" -->
+    <Spinner
+        android:id="@+id/spinner_baud_rate"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:layout_alignTop="@+id/textView2"
+        android:layout_toRightOf="@+id/textView2" />
+
+    <!-- Row 4: "Flow control" -->
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_baud_rate"
+        android:text="@string/text_flow_control"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <!-- Row 4: Flow control spinner-->
+    <Spinner
+        android:id="@+id/spinner_flow_control"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:layout_alignTop="@+id/textView7"
+        android:layout_toRightOf="@+id/textView7" />
+    
+    <!-- Row 5: "Data bits" -->
+    <TextView
+        android:id="@+id/textViewDataBits"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_flow_control"
+        android:text="@string/text_data_bits"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <!-- Row 5: Data bits spinner -->
+    <Spinner
+        android:id="@+id/spinner_data_bits"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:layout_alignTop="@+id/textViewDataBits"
+        android:layout_toRightOf="@+id/textViewDataBits" />
+    
+    <!-- Row 6: "Parity" -->
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_data_bits"
+        android:text="@string/text_parity"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+    
+    <!-- Row 6: Parity spinner -->
+    <Spinner
+        android:id="@+id/spinner_parity"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:layout_alignTop="@+id/textView4"
+        android:layout_toRightOf="@+id/textView4" />
+    
+    <!-- Row 7: "Stop bits" -->
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_parity"
+        android:text="@string/text_stop_bits"
+        android:textAppearance="?android:attr/textAppearanceMedium" />
+
+    <!-- Row 7: Stop bits spinner -->
+    <Spinner
+        android:id="@+id/spinner_stop_bits"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignLeft="@+id/spinner_port_name"
+        android:layout_alignTop="@+id/textView5"
+        android:layout_toRightOf="@+id/textView5" />
+    
+    <!-- Row 8: Scan button -->
+    <Button
+        android:id="@+id/button_scan"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/spinner_stop_bits"
+        android:onClick="OnScan"
+        android:text="@string/button_scan" />
+    
+    <!-- Row 8: Open button -->
+    <Button
+        android:id="@+id/button_open"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/button_scan"
+        android:layout_toRightOf="@+id/button_scan"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnOpen"
+        android:text="@string/button_open" />
+
+    <!-- Row 8: "Close button" -->
+	<Button
+        android:id="@+id/button_close"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/button_scan"
+        android:layout_toRightOf="@+id/button_open"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnClose"
+        android:text="@string/button_close" />
+    
+	<!-- Row 9: Property button -->
+	<Button
+        android:id="@+id/button_get_property"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/button_scan"
+        android:layout_alignParentLeft="true"
+        android:layout_marginTop="10dp"
+        android:onClick="OnGetProperty"
+        android:text="@string/button_get_property" />
+        
+	<!-- Row 9: Flush button -->
+	<Button
+        android:id="@+id/button_flush"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/button_get_property"
+        android:layout_toRightOf="@id/button_get_property"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnFlush"
+        android:text="@string/button_flush" />
+       
+	<!-- Row 9: Toggle RTS button -->
+	<Button
+        android:id="@+id/button_toggle_rts"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/button_get_property"
+        android:layout_toRightOf="@id/button_flush"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnToggleRts"
+        android:text="@string/button_toggle_rts" />
+        
+	<!-- Row 9: Toggle DTR button -->
+	<Button
+        android:id="@+id/button_toggle_dtr"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/button_get_property"
+        android:layout_toRightOf="@id/button_toggle_rts"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnToggleDtr"
+        android:text="@string/button_toggle_dtr" />
+			
+    <!-- Row 10: Write edit -->
+    <EditText
+        android:id="@+id/edit_write"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_below="@+id/button_get_property"
+        android:layout_marginTop="15dp"
+        android:ems="10"
+        android:inputType="text" />
+
+    <!-- Row 10: Write button -->
+	<Button
+        android:id="@+id/button_write"
+        android:layout_width="120dp"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/edit_write"
+        android:layout_toRightOf="@id/edit_write"
+        android:layout_marginLeft="20dp"
+        android:onClick="OnWrite"
+        android:text="@string/button_write" />
+    
+	<!-- Row 11: Message box -->
+    <EditText
+        android:id="@+id/text_log"
+        android:layout_width="fill_parent"
+        android:layout_height="300dp"
+        android:layout_below="@+id/button_write"
+        android:layout_marginTop="10dp"
+        android:ems="10"
+        android:background="#B2C896"
+        android:gravity="top"
+        android:scrollbars = "vertical"
+        android:textAlignment="viewStart"
+        android:textAppearance="?android:attr/textAppearanceSmall"
+        android:inputType="textMultiLine|textNoSuggestions" >
+
+        <requestFocus />
+    </EditText>
+
+</RelativeLayout>
+
+</ScrollView>
